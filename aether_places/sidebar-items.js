@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"enum":["BookmarkEdit","BookmarkError"],"fn":["bookmarked_urls","without_credentials"],"mod":["bookmarks","database","history","service"],"struct":["BookmarkNode","BookmarksEditor","HistoryCleaner","HistoryVisit","PlacesReply","PlacesService","PlacesStore","SavedBookmarks"],"type":["BookmarksReply","CleanerReply","VisitsReply"]};

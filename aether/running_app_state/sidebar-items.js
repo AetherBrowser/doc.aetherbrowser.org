@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"constant":["PLATFORM_WINDOW_FACTORY"],"enum":["UserInterfaceCommand"],"fn":["current_platform_window"],"struct":["RunningAppState","ScopedPlatformWindowFactory","ServoShellServoDelegate","WebViewCollection"]};

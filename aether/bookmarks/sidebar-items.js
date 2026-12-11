@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"constant":["ICON_SIZE"],"fn":["can_bookmark","encode_icon","icon_png","rgba_pixels"],"struct":["Bookmarks","PendingToggle"]};
