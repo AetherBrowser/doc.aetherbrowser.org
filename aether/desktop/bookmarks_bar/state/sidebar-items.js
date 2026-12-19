@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"constant":["SETTINGS_FILE"],"enum":["BarVisibility"],"fn":["load_visibility","save_visibility"],"struct":["BarVisibilitySetting","BookmarksBarState"]};

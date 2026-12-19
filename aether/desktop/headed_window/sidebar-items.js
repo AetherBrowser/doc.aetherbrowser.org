@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"constant":["INITIAL_WINDOW_TITLE","TOOLTIP_DELAY"],"fn":["load_icon","perform_bookmarks_bar_action","winit_phase_to_touch_event_type"],"struct":["CachedCustomCursor","HeadedWindow","TooltipTimer","TouchEventSimulator","XRWindow","XRWindowPose"]};
