@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"constant":["MAX_FOLDER_DEPTH","NOT_FOUND","TOO_DEEP"],"enum":["BookmarkEdit","BookmarkError"],"fn":["add_bookmark","ancestors","bookmarked_urls","check_folder","child_ids","children_of","create_folder","delete","folder_height","move_item","place_of","remove_bookmark","set_bookmark_icon","update","write_order"],"struct":["BookmarkNode"]};

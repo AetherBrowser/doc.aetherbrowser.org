@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"enum":["TokenType","TokenizePolicy"],"fn":["is_valid_name_codepoint","tokenize"],"static":["ID_CONTINUE","ID_START"],"struct":["Token","Tokenizer"]};

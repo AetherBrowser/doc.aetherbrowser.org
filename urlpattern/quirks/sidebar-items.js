@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"enum":["InnerMatcher","StringOrInit"],"fn":["parse_match_input","parse_pattern","parse_pattern_as_lib","process_construct_pattern_input","process_match_input"],"struct":["EcmaRegexp","MatchInput","Matcher","UrlPattern","UrlPatternComponent","UrlPatternInit"],"type":["Inputs"]};

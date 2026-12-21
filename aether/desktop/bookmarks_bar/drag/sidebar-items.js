@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"constant":["DRAG_LABEL_OFFSET","DRAG_OPEN_DELAY","DROP_MARKER_WIDTH","FOLDER_EDGE"],"enum":["Marker"],"fn":["drop_spot","ids_inside","show_drag_label"],"struct":["BarItem","Drag","DropList","DropSpot"]};
